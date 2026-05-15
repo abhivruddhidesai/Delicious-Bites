@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delicious Bites Restaurant</title>
+
+    
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+
+   
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop')
+            center/cover no-repeat;
+            height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .menu-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .gallery img {
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+        }
+
+        .navbar {
+            background-color: rgba(0,0,0,0.8);
+        }
+
+        .btn-custom {
+            background-color: #ff6b00;
+            color: white;
+        }
+
+        .btn-custom:hover {
+            background-color: #e55d00;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Delicious Bites</a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#menu">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<section class="hero text-center" id="home">
+    <div class="container">
+        <h1 class="display-3 fw-bold">Welcome to Delicious Bites</h1>
+        <p class="lead mt-3">
+            Experience the finest taste with fresh ingredients and amazing chefs.
+        </p>
+
+        <a href="#menu" class="btn btn-custom btn-lg mt-4">
+            Explore Menu
+        </a>
+    </div>
+</section>
+
+
+<section class="py-5" id="about">
+    <div class="container">
+        <h2 class="section-title">About Us</h2>
+
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img
+                    src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1200&auto=format&fit=crop"
+                    class="img-fluid rounded shadow"
+                    alt="Restaurant"
+                />
+            </div>
+
+            <div class="col-md-6 mt-4 mt-md-0">
+                <h3>Fine Dining Experience</h3>
+
+                <p>
+                    Delicious Bites is a premium restaurant offering world-class
+                    cuisine with a cozy atmosphere. We use fresh ingredients and
+                    authentic recipes to provide unforgettable flavors.
+                </p>
+
+                <p>
+                    Whether you're here for a family dinner, romantic date, or
+                    celebration, we ensure a memorable dining experience.
+                </p>
+
+                <a href="#contact" class="btn btn-dark">
+                    Book a Table
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="py-5 bg-light" id="menu">
+    <div class="container">
+        <h2 class="section-title">Our Special Menu</h2>
+
+        <div class="row g-4">
+
+            
+            <div class="col-md-4">
+                <div class="card menu-card shadow-sm border-0">
+                    <img
+                        src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1200&auto=format&fit=crop"
+                        class="card-img-top"
+                        alt="Pizza"
+                    />
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Italian Pizza</h5>
+                        <p class="card-text">
+                            Delicious cheesy pizza with fresh toppings.
+                        </p>
+
+                        <h6 class="text-danger">$15</h6>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-4">
+                <div class="card menu-card shadow-sm border-0">
+                    <img
+                        src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop"
+                        class="card-img-top"
+                        alt="Burger"
+                    />
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Classic Burger</h5>
+                        <p class="card-text">
+                            Juicy grilled burger with crispy fries.
+                        </p>
+
+                        <h6 class="text-danger">$12</h6>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-4">
+                <div class="card menu-card shadow-sm border-0">
+                    <img
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop"
+                        class="card-img-top"
+                        alt="Steak"
+                    />
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Premium Steak</h5>
+                        <p class="card-text">
+                            Tender steak cooked to perfection.
+                        </p>
+
+                        <h6 class="text-danger">$28</h6>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="py-5" id="gallery">
+    <div class="container">
+        <h2 class="section-title">Gallery</h2>
+
+        <div class="row g-4 gallery">
+
+            <div class="col-md-4">
+                <img
+                    src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1200&auto=format&fit=crop"
+                    class="rounded shadow"
+                    alt=""
+                />
+            </div>
+
+            <div class="col-md-4">
+                <img
+                    src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1200&auto=format&fit=crop"
+                    class="rounded shadow"
+                    alt=""
+                />
+            </div>
+
+            <div class="col-md-4">
+                <img
+                    src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1200&auto=format&fit=crop"
+                    class="rounded shadow"
+                    alt=""
+                />
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="py-5 bg-light" id="menu">
+    <div class="container">
+
+        <h2 class="section-title text-center fw-bold mb-5">
+            Our Delicious Menu
+        </h2>
+
+        
+        <ul class="nav nav-pills justify-content-center mb-5" id="menuTabs">
+            <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#mains">
+                    Mains
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#drinks">
+                    Drinks
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#desserts">
+                    Desserts
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#specials">
+                    Chef Specials
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+
+            
+            <div class="tab-pane fade show active" id="mains">
+
+                <div class="row g-4">
+
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Grilled Steak</h5>
+
+                                <p>
+                                    Premium grilled steak with herbs and butter sauce.
+                                </p>
+
+                                <h6 class="text-danger">$28</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Italian Pizza</h5>
+
+                                <p>
+                                    Fresh mozzarella pizza with organic toppings.
+                                </p>
+
+                                <h6 class="text-danger">$18</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Classic Burger</h5>
+
+                                <p>
+                                    Juicy beef burger served with crispy fries.
+                                </p>
+
+                                <h6 class="text-danger">$15</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Seafood Pasta</h5>
+
+                                <p>
+                                    Creamy pasta with shrimp, mussels and herbs.
+                                </p>
+
+                                <h6 class="text-danger">$24</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            
+            <div class="tab-pane fade" id="drinks">
+
+                <div class="row g-4">
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Fresh Mojito</h5>
+
+                                <p>
+                                    Mint, lemon and soda served chilled.
+                                </p>
+
+                                <h6 class="text-danger">$8</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Cold Coffee</h5>
+
+                                <p>
+                                    Creamy iced coffee topped with chocolate.
+                                </p>
+
+                                <h6 class="text-danger">$6</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Orange Juice</h5>
+
+                                <p>
+                                    Freshly squeezed organic orange juice.
+                                </p>
+
+                                <h6 class="text-danger">$5</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Berry Smoothie</h5>
+
+                                <p>
+                                    Mixed berry smoothie with yogurt and honey.
+                                </p>
+
+                                <h6 class="text-danger">$9</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+           
+            <div class="tab-pane fade" id="desserts">
+
+                <div class="row g-4">
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Chocolate Cake</h5>
+
+                                <p>
+                                    Rich chocolate layered cake with cream.
+                                </p>
+
+                                <h6 class="text-danger">$10</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Ice Cream Sundae</h5>
+
+                                <p>
+                                    Vanilla ice cream with chocolate syrup.
+                                </p>
+
+                                <h6 class="text-danger">$7</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Fruit Tart</h5>
+
+                                <p>
+                                    Fresh fruit tart with vanilla custard.
+                                </p>
+
+                                <h6 class="text-danger">$8</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow border-0">
+                            <img src="https://images.unsplash.com/photo-1464306076886-da185f6a9d05?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:220px; object-fit:cover;">
+
+                            <div class="card-body text-center">
+                                <h5 class="fw-bold">Cheesecake</h5>
+
+                                <p>
+                                    Creamy cheesecake with strawberry topping.
+                                </p>
+
+                                <h6 class="text-danger">$11</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+           
+            <div class="tab-pane fade" id="specials">
+
+                <div class="row g-4">
+
+                    <div class="col-lg-4">
+                        <div class="card shadow-lg border-0 bg-dark text-white">
+                            <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:250px; object-fit:cover;">
+
+                            <div class="card-body">
+                                <h4 class="fw-bold">Chef's Royal Platter</h4>
+
+                                <p>
+                                    A luxury platter featuring steak, seafood,
+                                    grilled vegetables and signature sauces.
+                                </p>
+
+                                <h5 class="text-warning">$45</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="card shadow-lg border-0 bg-danger text-white">
+                            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:250px; object-fit:cover;">
+
+                            <div class="card-body">
+                                <h4 class="fw-bold">Seafood Festival</h4>
+
+                                <p>
+                                    Fresh lobster, prawns and premium fish served
+                                    with garlic butter and herbs.
+                                </p>
+
+                                <h5 class="text-warning">$55</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="card shadow-lg border-0 bg-warning">
+                            <img src="https://images.unsplash.com/photo-1499028344343-cd173ffc68a9?q=80&w=1200&auto=format&fit=crop"
+                                 class="card-img-top"
+                                 style="height:250px; object-fit:cover;">
+
+                            <div class="card-body">
+                                <h4 class="fw-bold">Golden Family Combo</h4>
+
+                                <p>
+                                    Perfect combo meal for 4 people with pizza,
+                                    burgers, pasta and desserts.
+                                </p>
+
+                                <h5 class="text-danger">$70</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0 p-4 text-center">
+                    <i class="bi bi-star-fill text-warning fs-2"></i>
+
+                    <p class="mt-3">
+                        Amazing food and wonderful service. Highly recommended!
+                    </p>
+
+                    <h6>- John Doe</h6>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0 p-4 text-center">
+                    <i class="bi bi-star-fill text-warning fs-2"></i>
+
+                    <p class="mt-3">
+                        Best restaurant experience I’ve had in years.
+                    </p>
+
+                    <h6>- Sarah Smith</h6>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0 p-4 text-center">
+                    <i class="bi bi-star-fill text-warning fs-2"></i>
+
+                    <p class="mt-3">
+                        Great atmosphere and delicious meals.
+                    </p>
+
+                    <h6>- Michael Lee</h6>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<section class="py-5" id="order">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Order Online</h2>
+            <p class="text-muted">
+                Enjoy your favorite meals delivered fresh to your doorstep.
+            </p>
+        </div>
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <img
+                    src="https://images.unsplash.com/photo-1526367790999-0150786686a2?q=80&w=1200&auto=format&fit=crop"
+                    class="img-fluid rounded shadow"
+                    alt="Online Order"
+                >
+            </div>
+
+            <div class="col-lg-6 mt-4 mt-lg-0">
+
+                <div class="card shadow border-0 p-4">
+
+                    <form>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="Enter phone number">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Select Item</label>
+
+                            <select class="form-select">
+                                <option>Italian Pizza</option>
+                                <option>Classic Burger</option>
+                                <option>Seafood Pasta</option>
+                                <option>Chocolate Cake</option>
+                                <option>Berry Smoothie</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Quantity</label>
+                            <input type="number" class="form-control" value="1">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Delivery Address</label>
+                            <textarea class="form-control" rows="4"></textarea>
+                        </div>
+
+                        <button class="btn btn-danger w-100">
+                            Place Order
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-light" id="delivery">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Fast Delivery Service</h2>
+            <p class="text-muted">
+                Hot & fresh meals delivered quickly and safely.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+           
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow text-center p-4 h-100">
+
+                    <div class="mb-3">
+                        <i class="bi bi-bicycle text-danger" style="font-size:60px;"></i>
+                    </div>
+
+                    <h4 class="fw-bold">Quick Delivery</h4>
+
+                    <p>
+                        We deliver food within 30 minutes in nearby areas.
+                    </p>
+
+                </div>
+            </div>
+
+           
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow text-center p-4 h-100">
+
+                    <div class="mb-3">
+                        <i class="bi bi-box-seam text-warning" style="font-size:60px;"></i>
+                    </div>
+
+                    <h4 class="fw-bold">Safe Packaging</h4>
+
+                    <p>
+                        Hygienic and secure packaging for every order.
+                    </p>
+
+                </div>
+            </div>
+
+           
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow text-center p-4 h-100">
+
+                    <div class="mb-3">
+                        <i class="bi bi-geo-alt-fill text-success" style="font-size:60px;"></i>
+                    </div>
+
+                    <h4 class="fw-bold">Live Tracking</h4>
+
+                    <p>
+                        Track your food order in real-time with updates.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section class="py-5" id="contact">
+    <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="row">
+            <div class="col-md-6">
+                <h4>Get In Touch</h4>
+
+                <p>
+                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                    123 Main Street, Belgavi, Karnataka, India
+                </p>
+
+                <p>
+                    <i class="bi bi-telephone-fill text-danger"></i>
+                    +91 9954384290
+                </p>
+
+                <p>
+                    <i class="bi bi-envelope-fill text-danger"></i>
+                    info@deliciousbites.com
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <input
+                            type="text"
+                            class="form-control"
+                            placeholder="Your Name"
+                        />
+                    </div>
+
+                    <div class="mb-3">
+                        <input
+                            type="email"
+                            class="form-control"
+                            placeholder="Your Email"
+                        />
+                    </div>
+
+                    <div class="mb-3">
+                        <textarea
+                            class="form-control"
+                            rows="5"
+                            placeholder="Your Message"
+                        ></textarea>
+                    </div>
+
+                    <button class="btn btn-custom">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5" id="faq">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Frequently Asked Questions</h2>
+            <p class="text-muted">
+                Find answers to common questions about our restaurant.
+            </p>
+        </div>
+
+        <div class="accordion" id="faqAccordion">
+
+            
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq1">
+
+                        What are your opening hours?
+
+                    </button>
+                </h2>
+
+                <div
+                    id="faq1"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        We are open every day from 10:00 AM to 11:00 PM.
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq2">
+
+                        Do you offer home delivery?
+
+                    </button>
+                </h2>
+
+                <div
+                    id="faq2"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Yes, we provide fast home delivery services in nearby areas.
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq3">
+
+                        Can I reserve a table online?
+
+                    </button>
+                </h2>
+
+                <div
+                    id="faq3"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Yes, you can reserve your table through our contact form.
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq4">
+
+                        Do you offer vegetarian meals?
+
+                    </button>
+                </h2>
+
+                <div
+                    id="faq4"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Yes, we have a variety of vegetarian and vegan options.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<section class="py-5 bg-dark text-white" id="privacy">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Privacy Policy</h2>
+            <p class="text-light">
+                Your privacy and security are important to us.
+            </p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-lg-6 mb-4">
+
+                <div class="card bg-secondary border-0 h-100">
+                    <div class="card-body">
+
+                        <h4 class="fw-bold mb-3">
+                            Information We Collect
+                        </h4>
+
+                        <p>
+                            We may collect personal details such as your name,
+                            phone number, email address and delivery location
+                            for order processing and customer support.
+                        </p>
+
+                        <p>
+                            Payment information is securely processed through
+                            trusted payment gateways.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 mb-4">
+
+                <div class="card bg-secondary border-0 h-100">
+                    <div class="card-body">
+
+                        <h4 class="fw-bold mb-3">
+                            How We Protect Your Data
+                        </h4>
+
+                        <p>
+                            We use secure systems and encrypted technologies to
+                            protect customer information from unauthorized access.
+                        </p>
+
+                        <p>
+                            Your personal information will never be sold or shared
+                            with third parties without your permission.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<footer class="py-4 text-center">
+    <div class="container">
+        <p class="mb-1">
+            © 2026 Delicious Bites Restaurant. All Rights Reserved.
+        </p>
+
+        <div>
+            <a href="#" class="text-white me-3">
+                <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="#" class="text-white me-3">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="#" class="text-white">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
